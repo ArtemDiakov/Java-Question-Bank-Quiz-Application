@@ -48,3 +48,15 @@ Teachers can create question banks, add questions, remove questions, list questi
 
    ```bash
    git clone https://github.com/ArtemDiakov/Java-Question-Bank-Quiz-Application.git
+
+2. Open the project in IntelliJ IDEA or another Java IDE.
+3. Compile the source files in the src folder.
+4. Run QuizApplication.
+
+## Sample Data
+
+The repository includes question_banks.txt as an example of the text-file format produced by the application.
+
+## Notes
+
+This was an early university OOP project focused on Java fundamentals, menu-driven interaction, object modelling, collections and basic file output.
