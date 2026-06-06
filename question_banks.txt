@@ -1,0 +1,24 @@
+cs12320:q1
+Q1
+SINGLE_CHOICE
+T
+F
+[CorrectAnswer]
+T
+
+Q2 [BLANK].
+FILL_IN_THE_BLANK
+1991
+
+
+cs12020:q1
+Q1 text.
+SINGLE_CHOICE
+option1
+option2
+option3
+option4
+[CorrectAnswer]
+option4
+
+
